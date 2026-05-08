@@ -1,0 +1,10 @@
+git
+curl
+wget
+vim
+htop
+tree
+python3
+python3-pip
+net-tools
+tmux
